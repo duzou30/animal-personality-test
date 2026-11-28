@@ -11,7 +11,7 @@ const animals=[
 {id:'panda',emoji:'🦝',name:'小熊猫型',slogan:'不争不抢，自有节奏',tags:['松弛','治愈','佛系'],read:'你有自己的步调，不太会为了热闹而硬挤进人群。舒服的小日常、熟悉的人、安静待着的时光，都能给你不少能量。你不急着证明什么，反而让身边人觉得放松。想做的事慢慢来就好，偶尔也可以给自己安排一个小小的新鲜体验。',bright:['很会让相处变轻松','不容易被节奏带乱','懂得享受生活小事'],quirks:['出门前会和沙发告别很久','计划经常被午睡温柔打断'],buddy:'兔子',pair:'安安静静待着就很舒服',lucky:'一个没有闹钟的午觉',color:'#e5f2dc'},
 {id:'hamster',emoji:'🐹',name:'仓鼠型',slogan:'囤的不是东西，是安全感',tags:['踏实','念旧','会过日子'],read:'你喜欢把生活安排得稳稳当当，手边有熟悉的小物件，心里就更踏实。你记得别人随口提过的事，也擅长把日常照料得妥帖。偶尔囤点喜欢的东西，只是你表达安心的方式之一。给变化留个小位置，你会发现新体验也能很可靠。',bright:['踏实靠谱，做事有交代','很会珍惜人与物','生活安排得有条理'],quirks:['优惠券过期前认真研究半天','舍不得扔那个“可能有用”的盒子'],buddy:'水獭',pair:'它拉你出门，你帮它存钱',lucky:'抽屉里翻到的一块巧克力',color:'#f5e5c9'},
 {id:'owl',emoji:'🦉',name:'猫头鹰型',slogan:'你们在热闹，我在看透',tags:['冷静','观察力强','夜猫子'],read:'你习惯先观察，再决定要不要加入。很多别人忽略的小线索，你会默默收进心里；等你开口时，往往已经想过好几种可能。你不需要一直表现得热络，也能成为可靠的倾听者。别把所有事情都留到深夜琢磨，偶尔早点休息也很不错。',bright:['观察敏锐，判断冷静','擅长认真倾听','关键时刻很有主见'],quirks:['夜里突然想起白天一句话','别人还在聊，你已脑补三种结局'],buddy:'狐狸',pair:'深夜聊天局，永远聊不完',lucky:'凌晨一点的一首好歌',color:'#e5e9f7'}];
-const questions=[['周末终于空出来一天，你最想怎么过？',['躺平一整天，谁都别找我',['cat','panda']],['约朋友出门，必须热闹',['dog','otter']],['去没去过的地方瞎逛逛',['fox','otter']],['在家收拾屋子、囤点好吃的',['hamster','rabbit']]],['朋友突然说你“变了”，你第一反应是？',['变好了吧？',['fox']],['紧张：我哪里做错了吗',['rabbit','hamster']],['哈哈哈我一直这样',['otter','dog']],['哦，然后继续做自己的事',['cat','owl']]],['群里冷场了，你通常是？',['甩个表情包救场',['otter','dog']],['默默潜水，看大家聊',['owl','cat']],['抛个新话题出来',['fox']],['私聊活跃的人，让他暖场',['rabbit']]],['你最受不了哪种情况？',['计划被打乱',['hamster','owl']],['被冷落、没人理',['dog','rabbit']],['无聊，重复又没新意',['fox','otter']],['被管着、没自由',['cat','panda']]],['出去旅游，你是哪种人？',['做攻略的那个人，精确到小时',['owl','hamster']],['到了再说，走到哪算哪',['otter','panda']],['负责找好吃的',['panda','dog']],['负责拍照和出片',['fox','cat']]],['被夸的时候你会？',['嘴上说没有，心里狂喜',['cat','rabbit']],['开心到想原地转圈',['dog','otter']],['立刻夸回去',['fox']],['有点不好意思，想躲',['rabbit','hamster']]],['你的房间/桌面一般是？',['乱中有序，我自己能找到就行',['fox','otter']],['整整齐齐，分门别类',['hamster','owl']],['东西不多，清清爽爽',['cat']],['堆满喜欢的小玩意儿',['panda','rabbit']]],['遇到烦心事，你怎么消化？',['睡一觉，天大的事明天再说',['panda','dog']],['找朋友倒出来，说完就好一半',['dog','otter']],['自己待着想通，不想被打扰',['cat','owl']],['吃点好的，先把自己哄好',['hamster','panda']]],['在新环境里，你交朋友的速度是？',['很快，自来熟',['otter','dog']],['慢慢来，先观察一阵',['owl','cat']],['看眼缘，合得来就深交',['fox','cat']],['比较被动，等别人先来找我',['rabbit','hamster']]],['你最像哪种“充电方式”？',['独处充电，社交耗电',['cat','owl']],['人越多越来劲',['otter','dog']],['和一两个最亲的人待着',['rabbit','panda']],['吃吃睡睡就是充电',['panda','hamster']]],['别人对你最常见的评价是？',['有想法、不好猜',['fox','owl']],['靠谱、让人安心',['hamster','rabbit']],['好相处、没脾气',['panda','rabbit']],['有个性、有点酷',['cat','fox']]],['如果明天就能变成一种能力，你选？',['读懂别人的心思',['owl','fox']],['走到哪都受欢迎',['dog','otter']],['永远睡个好觉',['panda','hamster']],['不用开口就被人理解',['cat','rabbit']]]];
+const questions=[["周六早上醒来，今天没有安排，你最可能？",["先赖床，等心情慢慢上线",["cat","panda"]],["发消息问朋友要不要碰面",["dog","otter"]],["搜一家没去过的小店去探路",["fox","otter"]],["整理冰箱和待办，心里踏实",["hamster","rabbit"]]],["临出门前发现天气突然变了，你会？",["改计划也没关系，正好换个玩法",["otter","fox"]],["先看看会不会影响同行的人",["rabbit","dog"]],["迅速查路线和备选地点",["owl","hamster"]],["干脆留在家，按自己的节奏来",["cat","panda"]]],["朋友发来一句“有空聊聊吗”，你通常？",["马上回：怎么啦我在",["dog","rabbit"]],["先确认对方是不是遇到事了",["owl","cat"]],["问问是想电话还是出来走走",["otter","fox"]],["想好怎么安排时间再认真回复",["hamster","panda"]]],["挑一件日常小物，你更容易被什么打动？",["设计特别，有点小巧思",["fox","cat"]],["用起来顺手、质量靠谱",["hamster","owl"]],["软软的、看着就舒服",["panda","rabbit"]],["能和喜欢的人一起用或分享",["dog","otter"]]],["小组合作时，大家都还没开口，你会？",["先听听每个人想法，再找共同点",["rabbit","owl"]],["抛一个新鲜点子让大家接着聊",["fox","otter"]],["主动把任务分一下，免得遗漏",["hamster","dog"]],["看看气氛，等最合适的时候加入",["cat","panda"]]],["忙了一天回到家，你最想先做什么？",["关掉消息，安静待一会儿",["cat","owl"]],["找点好吃的犒劳自己",["hamster","panda"]],["给熟悉的人讲讲今天的趣事",["dog","otter"]],["洗个澡，把明天要用的东西准备好",["rabbit","hamster"]]],["逛街时看到一条没走过的小路，你会？",["拐进去看看，说不定有惊喜",["fox","otter"]],["先看地图和时间够不够",["owl","hamster"]],["问同行的人想不想一起探索",["dog","rabbit"]],["今天不赶路，慢慢走就好",["panda","cat"]]],["收到一笔意外的小奖金，你第一反应是？",["存起来，给未来留点余地",["hamster","owl"]],["买一件惦记很久的小东西",["cat","fox"]],["请朋友吃点好吃的",["dog","otter"]],["留一部分，剩下的改善日常舒适度",["rabbit","panda"]]],["计划被临时打断时，你更像？",["有点不爽，想先自己消化",["cat","owl"]],["马上找个替代方案继续推进",["fox","hamster"]],["没事，变化里也可能有乐趣",["otter","panda"]],["先确认大家都还好吗，再商量调整",["rabbit","dog"]]],["认识新朋友后，你通常怎么拉近距离？",["分享一个有趣的话题或冷知识",["fox","owl"]],["约个轻松活动，边玩边熟",["otter","dog"]],["记住对方说过的小事，下次再问",["rabbit","hamster"]],["等相处自然一点再慢慢打开自己",["cat","panda"]]],["桌上只剩最后一块点心，你会？",["问问大家要不要分着吃",["dog","rabbit"]],["留给最想吃它的那个人",["panda","cat"]],["先切开，保证每个人都能尝到",["hamster","owl"]],["提议玩个小游戏决定归属",["fox","otter"]]],["给下个月的自己留一句提醒，你会写？",["别忘了给自己留一点独处时间",["cat","owl"]],["遇到新鲜事就去试试看",["fox","otter"]],["好好吃饭，也记得联系朋友",["dog","rabbit"]],["慢慢来，准备好的都会派上用场",["hamster","panda"]]]];
 const priority=['cat','fox','otter','rabbit','dog','panda','hamster','owl'];let answers=Array(12).fill(null),index=0;const app=document.querySelector('#app');
 const footer='<footer class="footer">本测试仅供娱乐，开心就好</footer>';
 function home(){answers=Array(12).fill(null);index=0;app.innerHTML=`<section class="screen hero"><div class="eyebrow">A LITTLE PAUSE FOR YOU</div><div class="mascot">🐱</div><h1>你是什么小动物人格？</h1><p>12 道题，测出藏在你性格里的那只小动物</p><div class="animals">${animals.map(a=>`<span class="animal">${a.emoji}</span>`).join('')}</div><button class="primary" id="start">开始测试</button><div class="hint">约 1 分钟 · 无需登录 · 结果可以存图分享</div></section>${footer}`;document.querySelector('#start').onclick=()=>{index=0;renderQuestion()}}
@@ -22,4 +22,50 @@ function showResult(){const a=getResult();app.innerHTML=`<section class="screen"
 function toast(msg){const t=document.querySelector('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}async function copyText(s){try{await navigator.clipboard.writeText(s);toast('分享文案复制好啦！')}catch(e){const el=document.createElement('textarea');el.value=s;el.style.position='fixed';el.style.opacity='0';document.body.append(el);el.select();try{document.execCommand('copy');toast('分享文案复制好啦！')}catch(_){toast('复制没成功，请手动复制')}el.remove()}}
 function saveImage(a){const c=document.createElement('canvas');c.width=750;c.height=1000;const x=c.getContext('2d');x.fillStyle='#FFF8EE';x.fillRect(0,0,750,1000);x.fillStyle='#fffdf8';x.beginPath();x.roundRect(48,48,654,904,42);x.fill();x.fillStyle='#4A3428';x.textAlign='center';x.font='700 34px sans-serif';x.fillText('你是什么小动物人格？',375,142);x.fillStyle=a.color;x.beginPath();x.arc(375,390,160,0,Math.PI*2);x.fill();x.font='150px sans-serif';x.fillText(a.emoji,375,445);x.fillStyle='#4A3428';x.font='700 48px sans-serif';x.fillText(`你是一只 · ${a.name}`,375,625);x.fillStyle='#806a5b';x.font='30px sans-serif';x.fillText(a.slogan,375,690);a.tags.forEach((tag,i)=>{const bx=142+i*170;x.fillStyle='#e8f5ee';x.beginPath();x.roundRect(bx,740,140,54,27);x.fill();x.fillStyle='#4A3428';x.font='25px sans-serif';x.fillText(tag,bx+70,776)});x.fillStyle='#aa9280';x.font='22px sans-serif';x.fillText('本测试仅供娱乐，开心就好',375,885);c.toBlob(blob=>{if(!blob){toast('图片生成失败，请重试');return}const url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=`${a.name}-小动物人格.png`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('结果图已保存')},'image/png')}
 home();
-</script></body></html>
+</script><style>
+#cursorParticles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+</style>
+<canvas id="cursorParticles" aria-hidden="true"></canvas>
+<script>
+(function(){
+  if(!window.matchMedia || !matchMedia('(pointer:fine)').matches) return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var cv=document.getElementById('cursorParticles'), ctx=cv.getContext('2d');
+  var W,H,parts=[],last=0,raf=null;
+  var COLORS=['#FFB59E','#FFC7D6','#A9E5C5','#BDE3D0','#FFD9A0'];
+  function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;}
+  resize(); addEventListener('resize',resize);
+  function spawn(x,y){
+    for(var i=0;i<3;i++){
+      parts.push({x:x+(Math.random()-0.5)*8, y:y+(Math.random()-0.5)*8,
+        vx:(Math.random()-0.5)*0.6, vy:-0.4-Math.random()*0.7,
+        r:2+Math.random()*3.5, life:1, decay:0.012+Math.random()*0.012,
+        c:COLORS[(Math.random()*COLORS.length)|0]});
+    }
+    if(parts.length>140) parts.splice(0, parts.length-140);
+  }
+  function tick(){
+    ctx.clearRect(0,0,W,H);
+    parts=parts.filter(function(p){return p.life>0;});
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i];
+      p.x+=p.vx; p.y+=p.vy; p.life-=p.decay;
+      ctx.globalAlpha=Math.max(p.life,0)*0.85;
+      ctx.fillStyle=p.c;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r*p.life+0.4,0,6.2832); ctx.fill();
+    }
+    ctx.globalAlpha=1;
+    if(parts.length){ raf=requestAnimationFrame(tick); }
+    else { raf=null; ctx.clearRect(0,0,W,H); }
+  }
+  addEventListener('pointermove',function(e){
+    var now=performance.now();
+    if(now-last<24) return;
+    last=now;
+    spawn(e.clientX,e.clientY);
+    if(!raf) raf=requestAnimationFrame(tick);
+  },{passive:true});
+})();
+</script>
+
+</body></html>
